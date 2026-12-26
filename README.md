@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 640px)" srcset="assets/night-mobile.svg">
-  <img src="assets/night.svg" width="100%" alt="starkingd · 做学习工具，也用 Godot 做游戏。">
+  <source media="(max-width: 640px)" srcset="assets/night-mobile.svg?v=2">
+  <img src="assets/night.svg?v=2" width="100%" alt="starkingd · 我与我周旋久，宁作我">
 </picture>
 
 ### <a id="项目" href="https://github.com/starkingd/vibe-learning#readme"><img src="assets/orbit.svg" width="31" height="24" align="absmiddle" alt="">Vibe Learning</a>

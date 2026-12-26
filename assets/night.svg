@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
   <title id="title">starkingd</title>
-  <desc id="description">我做学习工具，也用 Godot 做游戏。夜空下，一条金色轨道连起地球、书页和荒原上的遗迹。</desc>
+  <desc id="description">我与我周旋久，宁作我。夜空下，一条金色轨道连起地球、书页和荒原上的遗迹。</desc>
   <defs>
     <linearGradient id="night" x2=".85" y2=".45">
       <stop stop-color="#0b132d"/><stop offset=".55" stop-color="#142753"/><stop offset="1" stop-color="#245381"/>
@@ -40,7 +40,7 @@
     <clipPath id="planet"><circle r="55"/></clipPath>
     <style>
       .name {font: bold 88px Georgia, 'Times New Roman', serif;letter-spacing:-4px}
-      .intro {font: 500 28px 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif}
+      .intro {font: 500 36px 'Kaiti SC', 'STKaiti', 'KaiTi', 'Noto Serif CJK SC', 'Songti SC', 'SimSun', serif;letter-spacing:3px}
     </style>
     <clipPath id="frame"><rect width="1200" height="320" rx="24"/></clipPath>
   </defs>
@@ -125,6 +125,6 @@
       <text class="name" fill="#fffbec" textLength="399" lengthAdjust="spacingAndGlyphs">starkingd</text>
       <use xlink:href="#star" transform="translate(442 -66) scale(1.62)" fill="#ffda77"/>
     </g>
-    <text class="intro" transform="translate(62 226)" fill="#cedff8">做学习工具，也用 <tspan fill="#ffdf8c" font-weight="700">Godot</tspan> 做游戏。</text>
+    <text class="intro" transform="translate(62 226)" fill="#e4ebfb">我与我周旋久，<tspan fill="#ffdf8c">宁作我</tspan></text>
   </g>
 </svg>
